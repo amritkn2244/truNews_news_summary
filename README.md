@@ -1,13 +1,9 @@
 Tru-News: Decentralized AI pipeline delivering hyper-concise, personalized intelligence.
 Tru-News is an end-to-end "Intelligence-as-a-Service" platform that automates the collection, summarization, and personalized delivery of global news. By integrating local LLMs and a custom automated backend, it provides a high-performance, $0-operational-cost alternative to commercial news aggregators.
 
-Team Number : #1
-
 Team Members: 
 1. Amrit Kumar Nayak (Reg. no: 2301104054)
 2. Kiran Kumar Jena  (Reg. no: 2301104084)
-3. Alisha Maharana   (Reg. no: 2301104053)
-4. Chinmay Mukhi     (Reg. no: 2301104068)
 
 🏗️ Engineering Overview
 The core challenge was to build a system that could process hundreds of articles daily without incurring massive API costs from providers like OpenAI.
